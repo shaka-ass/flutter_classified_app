@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 class CustomCard extends StatelessWidget {
@@ -96,7 +97,7 @@ class CustomCard extends StatelessWidget {
                           child:  GestureDetector(
                               child: Icon(Icons.favorite_border, size: _height/30,),
                               onTap: (){
-                                print('Fav');
+                                if (kDebugMode) print('Fav');
                               },
                           ),
                         ),
