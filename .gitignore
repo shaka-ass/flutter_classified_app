@@ -9,6 +9,12 @@
 .history
 .svn/
 
+# Gradle
+.gradle/
+
+# Local configuration (contains machine-specific SDK paths)
+local.properties
+
 # IntelliJ related
 *.iml
 *.ipr

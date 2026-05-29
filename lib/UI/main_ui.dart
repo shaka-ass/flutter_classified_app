@@ -1,9 +1,16 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_classifiedappclone/Model/categoryModel.dart';
 import 'package:flutter_classifiedappclone/Model/productModel.dart';
 import 'package:flutter_classifiedappclone/UI/Widgets/custom_shape.dart';
 import 'package:flutter_classifiedappclone/UI/Widgets/mainui_customcard.dart';
+
+void _debugLog(String message) {
+  if (kDebugMode) {
+    print(message);
+  }
+}
 
 
 class MainUI extends StatefulWidget {
@@ -35,7 +42,7 @@ class _MainUIState extends State<MainUI> {
           40000,
           "5 months",
           "Electronics",
-          8377028021,
+          0000000000,
           "assets/images/lenovot450.jpg",
           true),
       Product(
@@ -46,7 +53,7 @@ class _MainUIState extends State<MainUI> {
           60000,
           "5 months",
           "Mobiles",
-          8377028021,
+          0000000000,
           "assets/images/samsuns9+.jpg",
           true),
       Product(
@@ -57,7 +64,7 @@ class _MainUIState extends State<MainUI> {
           100000,
           "5 months",
           "Bike",
-          8377028021,
+          0000000000,
           "assets/images/bike.jpg",
           true),
       Product(
@@ -68,7 +75,7 @@ class _MainUIState extends State<MainUI> {
           35000,
           "5 months",
           "Electronics",
-          8377028021,
+          0000000000,
           "assets/images/canon.jpg",
           true),
       Product(
@@ -79,7 +86,7 @@ class _MainUIState extends State<MainUI> {
           4000,
           "5 months",
           "Furniture",
-          8377028021,
+          0000000000,
           "assets/images/sofa.jpg",
           true),
     ];
@@ -92,7 +99,7 @@ class _MainUIState extends State<MainUI> {
           60000,
           "5 months",
           "Mobiles",
-          8377028021,
+          0000000000,
           "assets/images/samsuns9+.jpg",
           true),
       Product(
@@ -103,7 +110,7 @@ class _MainUIState extends State<MainUI> {
           40000,
           "5 months",
           "Electronics",
-          8377028021,
+          0000000000,
           "assets/images/lenovot450.jpg",
           true),
       Product(
@@ -114,7 +121,7 @@ class _MainUIState extends State<MainUI> {
           100000,
           "5 months",
           "Bike",
-          8377028021,
+          0000000000,
           "assets/images/bike.jpg",
           true),
       Product(
@@ -125,7 +132,7 @@ class _MainUIState extends State<MainUI> {
           35000,
           "5 months",
           "Electronics",
-          8377028021,
+          0000000000,
           "assets/images/canon.jpg",
           true),
       Product(
@@ -136,7 +143,7 @@ class _MainUIState extends State<MainUI> {
           4000,
           "5 months",
           "Furniture",
-          8377028021,
+          0000000000,
           "assets/images/sofa.jpg",
           true),
     ];
@@ -149,7 +156,7 @@ class _MainUIState extends State<MainUI> {
           100000,
           "5 months",
           "Bike",
-          8377028021,
+          0000000000,
           "assets/images/bike.jpg",
           true),
       Product(
@@ -160,7 +167,7 @@ class _MainUIState extends State<MainUI> {
           35000,
           "5 months",
           "Electronics",
-          8377028021,
+          0000000000,
           "assets/images/canon.jpg",
           true),
       Product(
@@ -171,7 +178,7 @@ class _MainUIState extends State<MainUI> {
           60000,
           "5 months",
           "Mobiles",
-          8377028021,
+          0000000000,
           "assets/images/samsuns9+.jpg",
           true),
       Product(
@@ -182,7 +189,7 @@ class _MainUIState extends State<MainUI> {
           40000,
           "5 months",
           "Electronics",
-          8377028021,
+          0000000000,
           "assets/images/lenovot450.jpg",
           true),
       Product(
@@ -193,7 +200,7 @@ class _MainUIState extends State<MainUI> {
           4000,
           "5 months",
           "Furniture",
-          8377028021,
+          0000000000,
           "assets/images/sofa.jpg",
           true),
     ];
@@ -272,7 +279,7 @@ class _MainUIState extends State<MainUI> {
                     GestureDetector(
                         onTap: () {
                          // Navigator.of(context).pushNamed(TRENDING_UI);
-                          print('Showing all');
+                          _debugLog('Showing all');
                         },
                         child: Text(
                           'Show all',
@@ -296,7 +303,7 @@ class _MainUIState extends State<MainUI> {
                     GestureDetector(
                         onTap: () {
                           //Navigator.of(context).pushNamed(RECOMMEND_UI);
-                          print('Showing all');
+                          _debugLog('Showing all');
                         },
                         child: Text(
                           'Show all',
@@ -320,7 +327,7 @@ class _MainUIState extends State<MainUI> {
                     GestureDetector(
                         onTap: () {
                           //Navigator.of(context).pushNamed(DEALS_UI);
-                          print('Showing all');
+                          _debugLog('Showing all');
                         },
                         child: Text(
                           'Show all',
@@ -364,7 +371,7 @@ class _MainUIState extends State<MainUI> {
                   backgroundColor: Colors.white,
                 ),
                 title: Text("FlutterDevs"),
-                subtitle: Text("flutterDevs@aeologic.com",style: TextStyle(fontSize: 13),),
+                subtitle: Text("user@example.com",style: TextStyle(fontSize: 13),),
                 trailing: Icon(
                   Icons.arrow_forward_ios,
                   color: Colors.black,
@@ -513,7 +520,7 @@ class _MainUIState extends State<MainUI> {
                       children: <Widget>[
                         GestureDetector(
                           onTap: (){
-                            print('Editing location');
+                            _debugLog('Editing location');
                           },
                           child: Icon(
                             Icons.edit_location,
@@ -560,7 +567,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                   onTap: () {
                     //Navigator.of(context).pushNamed(ELECTRONICS_ITEM_LIST);
-                    print('Routing to Electronics item list');
+                    _debugLog('Routing to Electronics item list');
                   },
                   child: Image.asset(
                     'assets/images/gadget.png',
@@ -584,7 +591,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                     onTap: () {
                       //Navigator.of(context).pushNamed(PROPERTIES_ITEM_LIST);
-                      print('Routing to Properties item list');
+                      _debugLog('Routing to Properties item list');
                     },
                     child: Image.asset(
                       'assets/images/house.png',
@@ -607,7 +614,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                     onTap: () {
                       //Navigator.of(context).pushNamed(JOBS_ITEM_LIST);
-                      print('Routing to Jobs item list');
+                      _debugLog('Routing to Jobs item list');
                     },
                     child: Image.asset(
                       'assets/images/job.png',
@@ -630,7 +637,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                     onTap: () {
                       //Navigator.of(context).pushNamed(FURNITURE_ITEM_LIST);
-                      print('Routing to Furniture item list');
+                      _debugLog('Routing to Furniture item list');
                     },
                     child: Image.asset(
                       'assets/images/sofa.png',
@@ -653,7 +660,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                   onTap: (){
                     //Navigator.of(context).pushNamed(CARS_ITEM_LIST);
-                    print('Routing to Cars item list');
+                    _debugLog('Routing to Cars item list');
                   },
                   child: Image.asset(
                     'assets/images/car.png',
@@ -677,7 +684,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                   onTap: (){
                     //Navigator.of(context).pushNamed(BIKES_ITEM_LIST);
-                    print('Routing to Bikes item list');
+                    _debugLog('Routing to Bikes item list');
                   },
                   child: Image.asset(
                     'assets/images/bike.png',
@@ -701,7 +708,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                     onTap: () {
                       //Navigator.of(context).pushNamed(MOBILES_ITEM_LIST);
-                      print('Routing to Mobiles item list');
+                      _debugLog('Routing to Mobiles item list');
                     },
                     child: Image.asset(
                       'assets/images/smartphone.png',
@@ -724,7 +731,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                   onTap: (){
                     //Navigator.of(context).pushNamed(PETS_ITEM_LIST);
-                    print('Routing to Pets item list');
+                    _debugLog('Routing to Pets item list');
                   },
                   child: Image.asset(
                     'assets/images/pet.png',
@@ -755,7 +762,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                   onTap: () {
                     //Navigator.of(context).pushNamed(ELECTRONICS_ITEM_LIST);
-                    print('Routing to Electronics item list');
+                    _debugLog('Routing to Electronics item list');
                   },
                   child: Image.asset(
                     'assets/images/gadget.png',
@@ -779,7 +786,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                     onTap: () {
                       //Navigator.of(context).pushNamed(PROPERTIES_ITEM_LIST);
-                      print('Routing to Properties item list');
+                      _debugLog('Routing to Properties item list');
                     },
                     child: Image.asset(
                       'assets/images/house.png',
@@ -802,7 +809,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                     onTap: () {
                       //Navigator.of(context).pushNamed(JOBS_ITEM_LIST);
-                      print('Routing to Jobs item list');
+                      _debugLog('Routing to Jobs item list');
                     },
                     child: Image.asset(
                       'assets/images/job.png',
@@ -825,7 +832,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                     onTap: () {
                       //Navigator.of(context).pushNamed(FURNITURE_ITEM_LIST);
-                      print('Routing to Furniture item list');
+                      _debugLog('Routing to Furniture item list');
                     },
                     child: Image.asset(
                       'assets/images/sofa.png',
@@ -848,7 +855,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                   onTap: (){
                     //Navigator.of(context).pushNamed(CARS_ITEM_LIST);
-                    print('Routing to Cars item list');
+                    _debugLog('Routing to Cars item list');
                   },
                   child: Image.asset(
                     'assets/images/car.png',
@@ -872,7 +879,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                   onTap: (){
                     //Navigator.of(context).pushNamed(BIKES_ITEM_LIST);
-                    print('Routing to Bikes item list');
+                    _debugLog('Routing to Bikes item list');
                   },
                   child: Image.asset(
                     'assets/images/bike.png',
@@ -896,7 +903,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                     onTap: () {
                       //Navigator.of(context).pushNamed(MOBILES_ITEM_LIST);
-                      print('Routing to Mobiles item list');
+                      _debugLog('Routing to Mobiles item list');
                     },
                     child: Image.asset(
                       'assets/images/smartphone.png',
@@ -919,7 +926,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                   onTap: (){
                     //Navigator.of(context).pushNamed(PETS_ITEM_LIST);
-                    print('Routing to Pets item list');
+                    _debugLog('Routing to Pets item list');
                   },
                   child: Image.asset(
                     'assets/images/pet.png',
@@ -943,7 +950,7 @@ class _MainUIState extends State<MainUI> {
                 GestureDetector(
                   onTap: (){
                     //Navigator.of(context).pushNamed(FASHION_ITEM_LIST);
-                    print('Routing to Fashion item list');
+                    _debugLog('Routing to Fashion item list');
                   },
                   child: Image.asset(
                     'assets/images/dress.png',
@@ -991,7 +998,7 @@ class _MainUIState extends State<MainUI> {
     return GestureDetector(
       onTap: () {
         // Navigator.of(context).pushNamed(DETAIL_UI);
-        print("Routing to trending list page");
+        _debugLog("Routing to trending list page");
       },
       child: CustomCard(
         title: '${listItem[index].title}',
@@ -1026,7 +1033,7 @@ class _MainUIState extends State<MainUI> {
     return GestureDetector(
       onTap: () {
         //Navigator.of(context).pushNamed(DETAIL_UI);
-        print("Routing to detail page");
+        _debugLog("Routing to detail page");
       },
       child: CustomCard(
         title: '${listItem[index].title}',
@@ -1060,7 +1067,7 @@ class _MainUIState extends State<MainUI> {
     return GestureDetector(
       onTap: () {
         //Navigator.of(context).pushNamed(DETAIL_UI);
-        print("Routing to detail page");
+        _debugLog("Routing to detail page");
       },
       child: CustomCard(
         title: '${listItem[index].title}',

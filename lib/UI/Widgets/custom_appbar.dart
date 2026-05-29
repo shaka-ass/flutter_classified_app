@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 class CustomAppBar extends StatelessWidget {
@@ -24,7 +25,7 @@ class CustomAppBar extends StatelessWidget {
           IconButton(
               icon: Icon(Icons.arrow_back_ios),
               onPressed: (){
-                print("pop");
+                if (kDebugMode) print("pop");
                 Navigator.of(context).pop();
               }),
           SizedBox(width: 10,),
